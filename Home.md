@@ -1,12 +1,13 @@
 Welcome to the hellbender-os wiki!
 
-* Design Philosophy.
+* [[Design Philosophy|design-philosophy]].
 * Kernel.
     + Virtual memory management.
     + Physical memory management.
     + Processes / threads.
     + Scheduling.
     + Interrupt routing.
+    + Boot process.
 * Core Services.
     + Real-time clock.
     + Virtual file system.
