@@ -18,6 +18,7 @@ Welcome to the hellbender-os wiki!
     + VGA text mode.
     + Virtual TTYs.
     + Magic keys.
+    + Named semaphores.
 * User space.
     + Init process.
     + Hellbender interactive shell (HellISh).
