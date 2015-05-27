@@ -59,7 +59,7 @@ Welcome to the hellbender-os wiki!
     + wait_neq
     + yield
 * Inter process communication.
-    + Intel domain calls.
+    + Inter domain calls.
     + Semaphores.
     + Mutexes.
     + Condition variables.
