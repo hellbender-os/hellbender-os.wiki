@@ -4,4 +4,4 @@ To compile the tool chain:
 * extract the TAR packages into their respective directories under the repository root.
 * run "git checkout ." to replace repository files overwritten by the packages.
 * run the "./headers.sh" script in the repository root to populate "sysroot/".
-* compile the target "i686-hellbender" with "sysroot/", using [tool chain build instructions](http://wiki.osdev.org/OS_Specific_Toolchain) found in the OSDev Wiki.
+* compile the target "i686-hellbender" with "sysroot/", using [tool chain build instructions](http://wiki.osdev.org/Hosted_GCC_Cross-Compiler) found in the OSDev Wiki.
