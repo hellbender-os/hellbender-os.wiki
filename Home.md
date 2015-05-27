@@ -64,6 +64,6 @@ Welcome to the hellbender-os wiki!
     + Semaphores.
     + Mutexes.
     + Condition variables.
-* Tool chain.
+* [[Tool chain|tool-chain]].
     + bintools-2.25
     + gcc-4.9.2
